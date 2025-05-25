@@ -1,18 +1,5 @@
 {
-    "_notes": {
-        "line": "The following Pokemon won't work, due to them not existing",
-        "line": "(as of the time of writing this) on Showdown's server:",
-        "line": "rillaboom-gmax",
-        "line": "shiny/rillaboom-gmax",
-        "line": "cinderace-gmax",
-        "line": "shiny/cinderace-gmax",
-        "line": "",
-        "line": "The following Pokemon won't work, due to them not existing in",
-        "line": "the games:",
-        "line": "shiny/eevee-starter",
-        "line": "This notes section is not a requirement and can be removed."
-    },
-    "cache_location": "showdown",
+    "cache_location": "Showdown",
     "urls": {
         "normal": "https://play.pokemonshowdown.com/sprites/ani/",
         "shiny": "https://play.pokemonshowdown.com/sprites/ani-shiny/"
@@ -25,6 +12,7 @@
             "standard": "ivysaur.gif"
         },
         "3": {
+            "mega": "venusaur-mega.gif",
             "standard": "venusaur.gif"
         },
         "4": {
@@ -34,9 +22,9 @@
             "standard": "charmeleon.gif"
         },
         "6": {
-            "gmax": "charizard-gmax.gif",
-            "megax": "charizard-megax.gif",
-            "megay": "charizard-megay.gif",
+            "gigantamax": "charizard-gmax.gif",
+            "mega x": "charizard-megax.gif",
+            "mega y": "charizard-megay.gif",
             "standard": "charizard.gif"
         },
         "7": {
@@ -46,6 +34,7 @@
             "standard": "wartortle.gif"
         },
         "9": {
+            "mega": "blastoise-mega.gif",
             "standard": "blastoise.gif"
         },
         "10": {
@@ -55,7 +44,7 @@
             "standard": "metapod.gif"
         },
         "12": {
-            "gmax": "butterfree-gmax.gif",
+            "gigantamax": "butterfree-gmax.gif",
             "standard": "butterfree.gif"
         },
         "13": {
@@ -65,6 +54,7 @@
             "standard": "kakuna.gif"
         },
         "15": {
+            "mega": "beedrill-mega.gif",
             "standard": "beedrill.gif"
         },
         "16": {
@@ -74,19 +64,20 @@
             "standard": "pidgeotto.gif"
         },
         "18": {
-            "standard": "pidgeot.gif"
+            "mega": "pidgeot-mega.gif",
+            "standard": "pidgeotto.gif"
         },
         "19": {
             "alola": "rattata-alola.gif",
             "female": "rattata-f.gif",
-            "male": "rattata.gif",
-            "standard": "rattata.gif"
+            "male": "rattata.gif"
         },
         "20": {
+            "alola totem": "raticate-alola-totem.gif",
             "alola": "raticate-alola.gif",
             "female": "raticate-f.gif",
-            "male": "raticate.gif",
-            "standard": "raticate.gif"
+            "totem a": "raticate-totem-a.gif",
+            "male": "raticate.gif"
         },
         "21": {
             "standard": "spearow.gif"
@@ -101,21 +92,36 @@
             "standard": "arbok.gif"
         },
         "25": {
-            "standard": "pikachu.gif"
+            "alola": "pikachu-alola.gif",
+            "belle": "pikachu-belle.gif",
+            "cosplay": "pikachu-cosplay.gif",
+            "female": "pikachu-f.gif",
+            "gigantamax": "pikachu-gmax.gif",
+            "hoenn": "pikachu-hoenn.gif",
+            "kalos": "pikachu-kalos.gif",
+            "libre": "pikachu-libre.gif",
+            "original": "pikachu-original.gif",
+            "partner": "pikachu-partner.gif",
+            "phd": "pikachu-phd.gif",
+            "pop star": "pikachu-pop-star.gif",
+            "popstar": "pikachu-popstar.gif",
+            "rockstar": "pikachu-rockstar.gif",
+            "sinnoh": "pikachu-sinnoh.gif",
+            "starter female": "pikachu-starter-f.gif",
+            "starter": "pikachu-starter.gif",
+            "unova": "pikachu-unova.gif",
+            "male": "pikachu.gif"
         },
         "26": {
             "alola": "raichu-alola.gif",
-            "kanto": "raichu.gif",
             "standard": "raichu.gif"
         },
         "27": {
             "alola": "sandshrew-alola.gif",
-            "kanto": "sandshrew.gif",
             "standard": "sandshrew.gif"
         },
         "28": {
             "alola": "sandslash-alola.gif",
-            "kanto": "sandslash.gif",
             "standard": "sandslash.gif"
         },
         "29": {
@@ -144,12 +150,10 @@
         },
         "37": {
             "alola": "vulpix-alola.gif",
-            "kanto": "vulpix.gif",
             "standard": "vulpix.gif"
         },
         "38": {
             "alola": "ninetales-alola.gif",
-            "kanto": "ninetales.gif",
             "standard": "ninetales.gif"
         },
         "39": {
@@ -160,13 +164,11 @@
         },
         "41": {
             "female": "zubat-f.gif",
-            "male": "zubat.gif",
-            "standard": "zubat.gif"
+            "male": "zubat.gif"
         },
         "42": {
             "female": "golbat-f.gif",
-            "male": "golbat.gif",
-            "standard": "golbat.gif"
+            "male": "golbat.gif"
         },
         "43": {
             "standard": "oddish.gif"
@@ -178,7 +180,7 @@
             "standard": "vileplume.gif"
         },
         "46": {
-            "standard": "paras.gif"
+            "standard": "parasect.gif"
         },
         "47": {
             "standard": "parasect.gif"
@@ -191,24 +193,20 @@
         },
         "50": {
             "alola": "diglett-alola.gif",
-            "kanto": "diglett.gif",
             "standard": "diglett.gif"
         },
         "51": {
             "alola": "dugtrio-alola.gif",
-            "kanto": "dugtrio.gif",
             "standard": "dugtrio.gif"
         },
         "52": {
             "alola": "meowth-alola.gif",
             "galar": "meowth-galar.gif",
-            "gmax": "meowth-gmax.gif",
-            "kanto": "meowth.gif",
+            "gigantamax": "meowth-gmax.gif",
             "standard": "meowth.gif"
         },
         "53": {
             "alola": "persian-alola.gif",
-            "kanto": "persian.gif",
             "standard": "persian.gif"
         },
         "54": {
@@ -239,12 +237,13 @@
             "standard": "poliwrath.gif"
         },
         "63": {
-            "standard": "abra.gif"
+            "standard": "kadabra.gif"
         },
         "64": {
             "standard": "kadabra.gif"
         },
         "65": {
+            "mega": "alakazam-mega.gif",
             "standard": "alakazam.gif"
         },
         "66": {
@@ -254,7 +253,7 @@
             "standard": "machoke.gif"
         },
         "68": {
-            "gmax": "machamp-gmax.gif",
+            "gigantamax": "machamp-gmax.gif",
             "standard": "machamp.gif"
         },
         "69": {
@@ -274,37 +273,30 @@
         },
         "74": {
             "alola": "geodude-alola.gif",
-            "kanto": "geodude.gif",
             "standard": "geodude.gif"
         },
         "75": {
             "alola": "graveler-alola.gif",
-            "kanto": "graveler.gif",
             "standard": "graveler.gif"
         },
         "76": {
             "alola": "golem-alola.gif",
-            "kanto": "golem.gif",
             "standard": "golem.gif"
         },
         "77": {
             "galar": "ponyta-galar.gif",
-            "kanto": "ponyta.gif",
             "standard": "ponyta.gif"
         },
         "78": {
             "galar": "rapidash-galar.gif",
-            "kanto": "rapidash.gif",
             "standard": "rapidash.gif"
         },
         "79": {
             "galar": "slowpoke-galar.gif",
-            "kanto": "slowpoke.gif",
             "standard": "slowpoke.gif"
         },
         "80": {
             "galar": "slowbro-galar.gif",
-            "kanto": "slowbro.gif",
             "mega": "slowbro-mega.gif",
             "standard": "slowbro.gif"
         },
@@ -316,7 +308,6 @@
         },
         "83": {
             "galar": "farfetchd-galar.gif",
-            "kanto": "farfetchd.gif",
             "standard": "farfetchd.gif"
         },
         "84": {
@@ -333,13 +324,10 @@
         },
         "88": {
             "alola": "grimer-alola.gif",
-            "kanto": "grimer.gif",
             "standard": "grimer.gif"
         },
         "89": {
-            "alola": "muk-alola.gif",
-            "kanto": "muk.gif",
-            "standard": "muk.gif"
+            "alola": "muk-alola.gif"
         },
         "90": {
             "standard": "shellder.gif"
@@ -354,7 +342,7 @@
             "standard": "haunter.gif"
         },
         "94": {
-            "gmax": "gengar-gmax.gif",
+            "gigantamax": "gengar-gmax.gif",
             "mega": "gengar-mega.gif",
             "standard": "gengar.gif"
         },
@@ -371,7 +359,7 @@
             "standard": "krabby.gif"
         },
         "99": {
-            "gmax": "kingler-gmax.gif",
+            "gigantamax": "kingler-gmax.gif",
             "standard": "kingler.gif"
         },
         "100": {
@@ -385,15 +373,15 @@
         },
         "103": {
             "alola": "exeggutor-alola.gif",
-            "kanto": "exeggutor.gif",
             "standard": "exeggutor.gif"
         },
         "104": {
             "standard": "cubone.gif"
         },
         "105": {
+            "alola totem": "marowak-alola-totem.gif",
             "alola": "marowak-alola.gif",
-            "kanto": "marowak.gif",
+            "totem": "marowak-totem.gif",
             "standard": "marowak.gif"
         },
         "106": {
@@ -410,7 +398,6 @@
         },
         "110": {
             "galar": "weezing-galar.gif",
-            "kanto": "weezing.gif",
             "standard": "weezing.gif"
         },
         "111": {
@@ -418,8 +405,7 @@
         },
         "112": {
             "female": "rhydon-f.gif",
-            "male": "rhydon.gif",
-            "standard": "rhydon.gif"
+            "male": "rhydon.gif"
         },
         "113": {
             "standard": "chansey.gif"
@@ -428,6 +414,7 @@
             "standard": "tangela.gif"
         },
         "115": {
+            "mega": "kangaskhan-mega.gif",
             "standard": "kangaskhan.gif"
         },
         "116": {
@@ -450,13 +437,11 @@
         },
         "122": {
             "galar": "mrmime-galar.gif",
-            "kanto": "mrmime.gif",
             "standard": "mrmime.gif"
         },
         "123": {
             "female": "scyther-f.gif",
-            "male": "scyther.gif",
-            "standard": "scyther.gif"
+            "male": "scyther.gif"
         },
         "124": {
             "standard": "jynx.gif"
@@ -468,31 +453,35 @@
             "standard": "magmar.gif"
         },
         "127": {
+            "mega": "pinsir-mega.gif",
             "standard": "pinsir.gif"
         },
         "128": {
-            "standard": "tauros.gif"
+            "standard": "tauros.gif",
+            "paldea": "128-p.gif",
+            "paldea blaze": "128-p-1.gif",
+            "paldea aqua": "128-p-2.gif"
+            
         },
         "129": {
             "female": "magikarp-f.gif",
-            "male": "magikarp.gif",
-            "standard": "magikarp.gif"
+            "male": "magikarp.gif"
         },
         "130": {
             "mega": "gyarados-mega.gif",
             "standard": "gyarados.gif"
         },
         "131": {
-            "gmax": "lapras-gmax.gif",
+            "gigantamax": "lapras-gmax.gif",
             "standard": "lapras.gif"
         },
         "132": {
             "standard": "ditto.gif"
         },
         "133": {
-            "gmax": "eevee-gmax.gif",
-            "standard": "eevee.gif",
-            "starter": "eevee-starter.gif"
+            "gigantamax": "eevee-gmax.gif",
+            "starter": "eevee-starter.gif",
+            "standard": "eevee.gif"
         },
         "134": {
             "standard": "vaporeon.gif"
@@ -513,31 +502,29 @@
             "standard": "omastar.gif"
         },
         "140": {
-            "standard": "kabuto.gif"
+            "standard": "kabutops.gif"
         },
         "141": {
             "standard": "kabutops.gif"
         },
         "142": {
+            "mega": "aerodactyl-mega.gif",
             "standard": "aerodactyl.gif"
         },
         "143": {
-            "gmax": "snorlax-gmax.gif",
+            "gigantamax": "snorlax-gmax.gif",
             "standard": "snorlax.gif"
         },
         "144": {
             "galar": "articuno-galar.gif",
-            "kanto": "articuno.gif",
             "standard": "articuno.gif"
         },
         "145": {
             "galar": "zapdos-galar.gif",
-            "kanto": "zapdos.gif",
             "standard": "zapdos.gif"
         },
         "146": {
             "galar": "moltres-galar.gif",
-            "kanto": "moltres.gif",
             "standard": "moltres.gif"
         },
         "147": {
@@ -550,10 +537,14 @@
             "standard": "dragonite.gif"
         },
         "150": {
+            "mega x": "mewtwo-megax.gif",
+            "mega y": "mewtwo-megay.gif",
             "standard": "mewtwo.gif"
         },
         "151": {
-            "standard": "mew.gif"
+            "standard": "mewtwo.gif",
+            "mega x": "mewtwo-megax.gif",
+            "mega y": "mewtwo-megay.gif"
         },
         "152": {
             "standard": "chikorita.gif"
@@ -563,8 +554,7 @@
         },
         "154": {
             "female": "meganium-f.gif",
-            "male": "meganium.gif",
-            "standard": "meganium.gif"
+            "male": "meganium.gif"
         },
         "155": {
             "standard": "cyndaquil.gif"
@@ -598,13 +588,11 @@
         },
         "165": {
             "female": "ledyba-f.gif",
-            "male": "ledyba.gif",
-            "standard": "ledyba.gif"
+            "male": "ledyba.gif"
         },
         "166": {
             "female": "ledian-f.gif",
-            "male": "ledian.gif",
-            "standard": "ledian.gif"
+            "male": "ledian.gif"
         },
         "167": {
             "standard": "spinarak.gif"
@@ -637,12 +625,12 @@
             "standard": "togetic.gif"
         },
         "177": {
+            "eters eternamax": "eternatus-eternamax.gif",
             "standard": "natu.gif"
         },
         "178": {
             "female": "xatu-f.gif",
-            "male": "xatu.gif",
-            "standard": "xatu.gif"
+            "male": "xatu.gif"
         },
         "179": {
             "standard": "mareep.gif"
@@ -651,6 +639,7 @@
             "standard": "flaaffy.gif"
         },
         "181": {
+            "mega": "ampharos-mega.gif",
             "standard": "ampharos.gif"
         },
         "182": {
@@ -664,13 +653,11 @@
         },
         "185": {
             "female": "sudowoodo-f.gif",
-            "male": "sudowoodo.gif",
-            "standard": "sudowoodo.gif"
+            "male": "sudowoodo.gif"
         },
         "186": {
             "female": "politoed-f.gif",
-            "male": "politoed.gif",
-            "standard": "politoed.gif"
+            "male": "politoed.gif"
         },
         "187": {
             "standard": "hoppip.gif"
@@ -683,8 +670,7 @@
         },
         "190": {
             "female": "aipom-f.gif",
-            "male": "aipom.gif",
-            "standard": "aipom.gif"
+            "male": "aipom.gif"
         },
         "191": {
             "standard": "sunkern.gif"
@@ -698,12 +684,11 @@
         "194": {
             "female": "wooper-f.gif",
             "male": "wooper.gif",
-            "standard": "wooper.gif"
+            "paldea": "194-p.gif"
         },
         "195": {
             "female": "quagsire-f.gif",
-            "male": "quagsire.gif",
-            "standard": "quagsire.gif"
+            "male": "quagsire.gif"
         },
         "196": {
             "standard": "espeon.gif"
@@ -713,29 +698,51 @@
         },
         "198": {
             "female": "murkrow-f.gif",
-            "male": "murkrow.gif",
-            "standard": "murkrow.gif"
+            "male": "murkrow.gif"
         },
         "199": {
             "galar": "slowking-galar.gif",
-            "johto": "slowking.gif",
             "standard": "slowking.gif"
         },
         "200": {
             "standard": "misdreavus.gif"
         },
         "201": {
-            "standard": "unown.gif"
+            "a": "unown.gif",
+            "b": "unown-b.gif",
+            "c": "unown-c.gif",
+            "d": "unown-d.gif",
+            "e": "unown-e.gif",
+            "f": "unown-f.gif",
+            "g": "unown-g.gif",
+            "h": "unown-h.gif",
+            "j": "unown-j.gif",
+            "k": "unown-k.gif",
+            "l": "unown-l.gif",
+            "m": "unown-m.gif",
+            "n": "unown-n.gif",
+            "o": "unown-o.gif",
+            "p": "unown-p.gif",
+            "q": "unown-q.gif",
+            "r": "unown-r.gif",
+            "s": "unown-s.gif",
+            "t": "unown-t.gif",
+            "u": "unown-u.gif",
+            "v": "unown-v.gif",
+            "w": "unown-w.gif",
+            "x": "unown-x.gif",
+            "y": "unown-y.gif",
+            "z": "unown-z.gif",
+            "exclamation": "unown-exclamation.gif",
+            "question": "unown-question.gif"
         },
         "202": {
             "female": "wobbuffet-f.gif",
-            "male": "wobbuffet.gif",
-            "standard": "wobbuffet.gif"
+            "male": "wobbuffet.gif"
         },
         "203": {
             "female": "girafarig-f.gif",
-            "male": "girafarig.gif",
-            "standard": "girafarig.gif"
+            "male": "girafarig.gif"
         },
         "204": {
             "standard": "pineco.gif"
@@ -748,11 +755,12 @@
         },
         "207": {
             "female": "gligar-f.gif",
-            "male": "gligar.gif",
-            "standard": "gligar.gif"
+            "male": "gligar.gif"
         },
         "208": {
-            "standard": "steelix.gif"
+            "female": "steelix-f.gif",
+            "mega": "steelix-mega.gif",
+            "male": "steelix.gif"
         },
         "209": {
             "standard": "snubbull.gif"
@@ -765,29 +773,27 @@
         },
         "212": {
             "female": "scizor-f.gif",
-            "male": "scizor.gif",
-            "standard": "scizor.gif"
+            "mega": "scizor-mega.gif",
+            "male": "scizor.gif"
         },
         "213": {
             "standard": "shuckle.gif"
         },
         "214": {
             "female": "heracross-f.gif",
-            "male": "heracross.gif",
-            "standard": "heracross.gif"
+            "mega": "heracross-mega.gif",
+            "male": "heracross.gif"
         },
         "215": {
             "female": "sneasel-f.gif",
-            "male": "sneasel.gif",
-            "standard": "sneasel.gif"
+            "male": "sneasel.gif"
         },
         "216": {
             "standard": "teddiursa.gif"
         },
         "217": {
             "female": "ursaring-f.gif",
-            "male": "ursaring.gif",
-            "standard": "ursaring.gif"
+            "male": "ursaring.gif"
         },
         "218": {
             "standard": "slugma.gif"
@@ -800,12 +806,10 @@
         },
         "221": {
             "female": "piloswine-f.gif",
-            "male": "piloswine.gif",
-            "standard": "piloswine.gif"
+            "male": "piloswine.gif"
         },
         "222": {
             "galar": "corsola-galar.gif",
-            "johto": "corsola.gif",
             "standard": "corsola.gif"
         },
         "223": {
@@ -813,8 +817,7 @@
         },
         "224": {
             "female": "octillery-f.gif",
-            "male": "octillery.gif",
-            "standard": "octillery.gif"
+            "male": "octillery.gif"
         },
         "225": {
             "standard": "delibird.gif"
@@ -830,9 +833,8 @@
         },
         "229": {
             "female": "houndoom-f.gif",
-            "male": "houndoom.gif",
             "mega": "houndoom-mega.gif",
-            "standard": "houndoom.gif"
+            "male": "houndoom.gif"
         },
         "230": {
             "standard": "kingdra.gif"
@@ -842,8 +844,7 @@
         },
         "232": {
             "female": "donphan-f.gif",
-            "male": "donphan.gif",
-            "standard": "donphan.gif"
+            "male": "donphan.gif"
         },
         "233": {
             "standard": "porygon2.gif"
@@ -891,6 +892,7 @@
             "standard": "pupitar.gif"
         },
         "248": {
+            "mega": "tyranitar-mega.gif",
             "standard": "tyranitar.gif"
         },
         "249": {
@@ -909,22 +911,21 @@
             "standard": "grovyle.gif"
         },
         "254": {
+            "mega": "sceptile-mega.gif",
             "standard": "sceptile.gif"
         },
         "255": {
             "female": "torchic-f.gif",
-            "male": "torchic.gif",
-            "standard": "torchic.gif"
+            "male": "torchic.gif"
         },
         "256": {
             "female": "combusken-f.gif",
-            "male": "combusken.gif",
-            "standard": "combusken.gif"
+            "male": "combusken.gif"
         },
         "257": {
             "female": "blaziken-f.gif",
-            "male": "blaziken.gif",
-            "standard": "blaziken.gif"
+            "mega": "blaziken-mega.gif",
+            "male": "blaziken.gif"
         },
         "258": {
             "standard": "mudkip.gif"
@@ -933,6 +934,7 @@
             "standard": "marshtomp.gif"
         },
         "260": {
+            "mega": "swampert-mega.gif",
             "standard": "swampert.gif"
         },
         "261": {
@@ -943,12 +945,10 @@
         },
         "263": {
             "galar": "zigzagoon-galar.gif",
-            "hoenn": "zigzagoon.gif",
             "standard": "zigzagoon.gif"
         },
         "264": {
             "galar": "linoone-galar.gif",
-            "hoenn": "linoone.gif",
             "standard": "linoone.gif"
         },
         "265": {
@@ -959,16 +959,14 @@
         },
         "267": {
             "female": "beautifly-f.gif",
-            "male": "beautifly.gif",
-            "standard": "beautifly.gif"
+            "male": "beautifly.gif"
         },
         "268": {
             "standard": "cascoon.gif"
         },
         "269": {
             "female": "dustox-f.gif",
-            "male": "dustox.gif",
-            "standard": "dustox.gif"
+            "male": "dustox.gif"
         },
         "270": {
             "standard": "lotad.gif"
@@ -978,21 +976,18 @@
         },
         "272": {
             "female": "ludicolo-f.gif",
-            "male": "ludicolo.gif",
-            "standard": "ludicolo.gif"
+            "male": "ludicolo.gif"
         },
         "273": {
             "standard": "seedot.gif"
         },
         "274": {
             "female": "nuzleaf-f.gif",
-            "male": "nuzleaf.gif",
-            "standard": "nuzleaf.gif"
+            "male": "nuzleaf.gif"
         },
         "275": {
             "female": "shiftry-f.gif",
-            "male": "shiftry.gif",
-            "standard": "shiftry.gif"
+            "male": "shiftry.gif"
         },
         "276": {
             "standard": "taillow.gif"
@@ -1013,6 +1008,7 @@
             "standard": "kirlia.gif"
         },
         "282": {
+            "mega": "gardevoir-mega.gif",
             "standard": "gardevoir.gif"
         },
         "283": {
@@ -1073,34 +1069,37 @@
             "standard": "delcatty.gif"
         },
         "302": {
+            "mega": "sableye-mega.gif",
             "standard": "sableye.gif"
         },
         "303": {
+            "mega": "mawile-mega.gif",
             "standard": "mawile.gif"
         },
         "304": {
-            "standard": "aron.gif"
+            "standard": "volcarona.gif"
         },
         "305": {
             "standard": "lairon.gif"
         },
         "306": {
+            "mega": "aggron-mega.gif",
             "standard": "aggron.gif"
         },
         "307": {
             "female": "meditite-f.gif",
-            "male": "meditite.gif",
-            "standard": "meditite.gif"
+            "male": "meditite.gif"
         },
         "308": {
             "female": "medicham-f.gif",
-            "male": "medicham.gif",
-            "standard": "medicham.gif"
+            "mega": "medicham-mega.gif",
+            "male": "medicham.gif"
         },
         "309": {
             "standard": "electrike.gif"
         },
         "310": {
+            "mega": "manectric-mega.gif",
             "standard": "manectric.gif"
         },
         "311": {
@@ -1117,23 +1116,22 @@
         },
         "315": {
             "female": "roselia-f.gif",
-            "male": "roselia.gif",
-            "standard": "roselia.gif"
+            "male": "roselia.gif"
         },
         "316": {
+            "cramorant g": "cramorant-gulping.gif",
             "female": "gulpin-f.gif",
-            "male": "gulpin.gif",
-            "standard": "gulpin.gif"
+            "male": "gulpin.gif"
         },
         "317": {
             "female": "swalot-f.gif",
-            "male": "swalot.gif",
-            "standard": "swalot.gif"
+            "male": "swalot.gif"
         },
         "318": {
             "standard": "carvanha.gif"
         },
         "319": {
+            "mega": "sharpedo-mega.gif",
             "standard": "sharpedo.gif"
         },
         "320": {
@@ -1144,13 +1142,12 @@
         },
         "322": {
             "female": "numel-f.gif",
-            "male": "numel.gif",
-            "standard": "numel.gif"
+            "male": "numel.gif"
         },
         "323": {
             "female": "camerupt-f.gif",
-            "male": "camerupt.gif",
-            "standard": "camerupt.gif"
+            "mega": "camerupt-mega.gif",
+            "male": "camerupt.gif"
         },
         "324": {
             "standard": "torkoal.gif"
@@ -1178,13 +1175,13 @@
         },
         "332": {
             "female": "cacturne-f.gif",
-            "male": "cacturne.gif",
-            "standard": "cacturne.gif"
+            "male": "cacturne.gif"
         },
         "333": {
             "standard": "swablu.gif"
         },
         "334": {
+            "mega": "altaria-mega.gif",
             "standard": "altaria.gif"
         },
         "335": {
@@ -1233,11 +1230,13 @@
             "standard": "feebas.gif"
         },
         "350": {
-            "female": "milotic.gif",
-            "male": "milotic.gif",
-            "standard": "milotic.gif"
+            "female": "milotic-f.gif",
+            "male": "milotic.gif"
         },
         "351": {
+            "rainy": "castform-rainy.gif",
+            "snowy": "castform-snowy.gif",
+            "sunny": "castform-sunny.gif",
             "standard": "castform.gif"
         },
         "352": {
@@ -1247,6 +1246,7 @@
             "standard": "shuppet.gif"
         },
         "354": {
+            "mega": "banette-mega.gif",
             "standard": "banette.gif"
         },
         "355": {
@@ -1262,6 +1262,7 @@
             "standard": "chimecho.gif"
         },
         "359": {
+            "mega": "absol-mega.gif",
             "standard": "absol.gif"
         },
         "360": {
@@ -1271,6 +1272,7 @@
             "standard": "snorunt.gif"
         },
         "362": {
+            "mega": "glalie-mega.gif",
             "standard": "glalie.gif"
         },
         "363": {
@@ -1293,8 +1295,7 @@
         },
         "369": {
             "female": "relicanth-f.gif",
-            "male": "relicanth.gif",
-            "standard": "relicanth.gif"
+            "male": "relicanth.gif"
         },
         "370": {
             "standard": "luvdisc.gif"
@@ -1306,6 +1307,7 @@
             "standard": "shelgon.gif"
         },
         "373": {
+            "mega": "salamence-mega.gif",
             "standard": "salamence.gif"
         },
         "374": {
@@ -1315,6 +1317,7 @@
             "standard": "metang.gif"
         },
         "376": {
+            "mega": "metagross-mega.gif",
             "standard": "metagross.gif"
         },
         "377": {
@@ -1384,57 +1387,50 @@
         },
         "396": {
             "female": "starly-f.gif",
-            "male": "starly.gif",
-            "standard": "starly.gif"
+            "male": "starly.gif"
         },
         "397": {
             "female": "staravia-f.gif",
-            "male": "staravia.gif",
-            "standard": "staravia.gif"
+            "male": "staravia.gif"
         },
         "398": {
             "female": "staraptor-f.gif",
-            "male": "staraptor.gif",
-            "standard": "staraptor.gif"
+            "male": "staraptor.gif"
         },
         "399": {
             "female": "bidoof-f.gif",
-            "male": "bidoof.gif",
-            "standard": "bidoof.gif"
+            "male": "bidoof.gif"
         },
         "400": {
             "female": "bibarel-f.gif",
-            "male": "bibarel.gif",
-            "standard": "bibarel.gif"
+            "male": "bibarel.gif"
         },
         "401": {
             "female": "kricketot-f.gif",
-            "male": "kricketot.gif",
-            "standard": "kricketot.gif"
+            "male": "kricketot.gif"
         },
         "402": {
             "female": "kricketune-f.gif",
-            "male": "kricketune.gif",
-            "standard": "kricketune.gif"
+            "male": "kricketune.gif"
         },
         "403": {
-            "standard": "shinx.gif"
+            "female": "shinx-f.gif",
+            "male": "shinx.gif"
         },
         "404": {
             "female": "luxio-f.gif",
-            "male": "luxio.gif",
-            "standard": "luxio.gif"
+            "male": "luxio.gif"
         },
         "405": {
             "female": "luxray-f.gif",
-            "male": "luxray.gif",
-            "standard": "luxray.gif"
+            "male": "luxray.gif"
         },
         "406": {
             "standard": "budew.gif"
         },
         "407": {
-            "standard": "roserade.gif"
+            "female": "roserade-f.gif",
+            "male": "roserade.gif"
         },
         "408": {
             "standard": "cranidos.gif"
@@ -1449,59 +1445,55 @@
             "standard": "bastiodon.gif"
         },
         "412": {
-            "plant": "burmy.gif",
             "sandy": "burmy-sandy.gif",
-            "standard": "burmy.gif",
-            "trash": "burmy-trash.gif"
+            "trash": "burmy-trash.gif",
+            "standard": "burmy.gif"
         },
         "413": {
-            "plant": "wormadam.gif",
             "sandy": "wormadam-sandy.gif",
-            "standard": "wormadam.gif",
-            "trash": "wormadam-trash.gif"
+            "trash": "wormadam-trash.gif",
+            "standard": "wormadam.gif"
         },
         "414": {
             "standard": "mothim.gif"
         },
         "415": {
             "female": "combee-f.gif",
-            "male": "combee.gif",
-            "standard": "combee.gif"
+            "male": "combee.gif"
         },
         "416": {
             "standard": "vespiquen.gif"
         },
         "417": {
             "female": "pachirisu-f.gif",
-            "male": "pachirisu.gif",
-            "standard": "pachirisu.gif"
+            "male": "pachirisu.gif"
         },
         "418": {
             "female": "buizel-f.gif",
-            "male": "buizel.gif",
-            "standard": "buizel.gif"
+            "male": "buizel.gif"
         },
         "419": {
             "female": "floatzel-f.gif",
-            "male": "floatzel.gif",
-            "standard": "floatzel.gif"
+            "male": "floatzel.gif"
         },
         "420": {
             "standard": "cherubi.gif"
         },
         "421": {
+            "sunshine": "cherrim-sunshine.gif",
             "standard": "cherrim.gif"
         },
         "422": {
+            "east": "shellos-east.gif",
             "standard": "shellos.gif"
         },
         "423": {
+            "east": "gastrodon-east.gif",
             "standard": "gastrodon.gif"
         },
         "424": {
             "female": "ambipom-f.gif",
-            "male": "ambipom.gif",
-            "standard": "ambipom.gif"
+            "male": "ambipom.gif"
         },
         "425": {
             "standard": "drifloon.gif"
@@ -1513,6 +1505,7 @@
             "standard": "buneary.gif"
         },
         "428": {
+            "mega": "lopunny-mega.gif",
             "standard": "lopunny.gif"
         },
         "429": {
@@ -1559,18 +1552,16 @@
         },
         "443": {
             "female": "gible-f.gif",
-            "male": "gible.gif",
-            "standard": "gible.gif"
+            "male": "gible.gif"
         },
         "444": {
-            "female": "gabite.gif",
-            "male": "gabite-f.gif",
-            "standard": "gabite.gif"
+            "female": "gabite-f.gif",
+            "male": "gabite.gif"
         },
         "445": {
             "female": "garchomp-f.gif",
-            "male": "garchomp.gif",
-            "standard": "garchomp.gif"
+            "mega": "garchomp-mega.gif",
+            "male": "garchomp.gif"
         },
         "446": {
             "standard": "munchlax.gif"
@@ -1579,15 +1570,16 @@
             "standard": "riolu.gif"
         },
         "448": {
+            "mega": "lucario-mega.gif",
             "standard": "lucario.gif"
         },
         "449": {
-            "standard": "hippopotas.gif"
+            "female": "hippopotas-f.gif",
+            "male": "hippopotas.gif"
         },
         "450": {
-            "standard": "hippowdon.gif",
-            "male": "hippowdon.gif",
-            "female": "hippowdon-f.gif"
+            "female": "hippowdon-f.gif",
+            "male": "hippowdon.gif"
         },
         "451": {
             "standard": "skorupi.gif"
@@ -1597,44 +1589,38 @@
         },
         "453": {
             "female": "croagunk-f.gif",
-            "male": "croagunk.gif",
-            "standard": "croagunk.gif"
+            "male": "croagunk.gif"
         },
         "454": {
             "female": "toxicroak-f.gif",
-            "male": "toxicroak.gif",
-            "standard": "toxicroak.gif"
+            "male": "toxicroak.gif"
         },
         "455": {
             "standard": "carnivine.gif"
         },
         "456": {
             "female": "finneon-f.gif",
-            "male": "finneon.gif",
-            "standard": "finneon.gif"
+            "male": "finneon.gif"
         },
         "457": {
             "female": "lumineon-f.gif",
-            "male": "lumineon.gif",
-            "standard": "lumineon.gif"
+            "male": "lumineon.gif"
         },
         "458": {
             "standard": "mantyke.gif"
         },
         "459": {
             "female": "snover-f.gif",
-            "male": "snover.gif",
-            "standard": "snover.gif"
+            "male": "snover.gif"
         },
         "460": {
             "female": "abomasnow-f.gif",
-            "male": "abomasnow.gif",
-            "standard": "abomasnow.gif"
+            "mega": "abomasnow-mega.gif",
+            "male": "abomasnow.gif"
         },
         "461": {
             "female": "weavile-f.gif",
-            "male": "weavile.gif",
-            "standard": "weavile.gif"
+            "male": "weavile.gif"
         },
         "462": {
             "standard": "magnezone.gif"
@@ -1644,13 +1630,11 @@
         },
         "464": {
             "female": "rhyperior-f.gif",
-            "male": "rhyperior.gif",
-            "standard": "rhyperior.gif"
+            "male": "rhyperior.gif"
         },
         "465": {
             "female": "tangrowth-f.gif",
-            "male": "tangrowth.gif",
-            "standard": "tangrowth.gif"
+            "male": "tangrowth.gif"
         },
         "466": {
             "standard": "electivire.gif"
@@ -1675,13 +1659,13 @@
         },
         "473": {
             "female": "mamoswine-f.gif",
-            "male": "mamoswine.gif",
-            "standard": "mamoswine.gif"
+            "male": "mamoswine.gif"
         },
         "474": {
             "standard": "porygonz.gif"
         },
         "475": {
+            "mega": "gallade-mega.gif",
             "standard": "gallade.gif"
         },
         "476": {
@@ -1694,7 +1678,17 @@
             "standard": "froslass.gif"
         },
         "479": {
-            "standard": "rotom.gif"
+            "female": "rotom-f.gif",
+            "femalean": "rotom-fan.gif",
+            "femalerost": "rotom-frost.gif",
+            "h": "rotom-h.gif",
+            "heat": "rotom-heat.gif",
+            "m": "rotom-m.gif",
+            "mow": "rotom-mow.gif",
+            "s": "rotom-s.gif",
+            "w": "rotom-w.gif",
+            "wash": "rotom-wash.gif",
+            "male": "rotom.gif"
         },
         "480": {
             "standard": "uxie.gif"
@@ -1718,6 +1712,7 @@
             "standard": "regigigas.gif"
         },
         "487": {
+            "origin": "giratina-origin.gif",
             "standard": "giratina.gif"
         },
         "488": {
@@ -1737,6 +1732,23 @@
             "standard": "shaymin.gif"
         },
         "493": {
+            "bug": "arceus-bug.gif",
+            "dark": "arceus-dark.gif",
+            "dragon": "arceus-dragon.gif",
+            "electric": "arceus-electric.gif",
+            "femaleairy": "arceus-fairy.gif",
+            "femaleighting": "arceus-fighting.gif",
+            "femaleire": "arceus-fire.gif",
+            "femalelying": "arceus-flying.gif",
+            "ghost": "arceus-ghost.gif",
+            "grass": "arceus-grass.gif",
+            "ground": "arceus-ground.gif",
+            "ice": "arceus-ice.gif",
+            "poison": "arceus-poison.gif",
+            "psychic": "arceus-psychic.gif",
+            "rock": "arceus-rock.gif",
+            "steel": "arceus-steel.gif",
+            "water": "arceus-water.gif",
             "standard": "arceus.gif"
         },
         "494": {
@@ -1822,8 +1834,7 @@
         },
         "521": {
             "female": "unfezant-f.gif",
-            "male": "unfezant.gif",
-            "standard": "unfezant.gif"
+            "male": "unfezant.gif"
         },
         "522": {
             "standard": "blitzle.gif"
@@ -1853,6 +1864,7 @@
             "standard": "excadrill.gif"
         },
         "531": {
+            "mega": "audino-mega.gif",
             "standard": "audino.gif"
         },
         "532": {
@@ -1910,6 +1922,7 @@
             "standard": "lilligant.gif"
         },
         "550": {
+            "bluestriped": "basculin-bluestriped.gif",
             "standard": "basculin.gif"
         },
         "551": {
@@ -1923,14 +1936,12 @@
         },
         "554": {
             "galar": "darumaka-galar.gif",
-            "sinnoh": "darumaka.gif",
             "standard": "darumaka.gif"
         },
         "555": {
             "galar": "darmanitan-galar.gif",
             "galarzen": "darmanitan-galarzen.gif",
-            "sinnoh": "darmanitan.gif",
-            "sinnohzen": "darmanitan-zen.gif",
+            "zen": "darmanitan-zen.gif",
             "standard": "darmanitan.gif"
         },
         "556": {
@@ -1953,8 +1964,7 @@
         },
         "562": {
             "galar": "yamask-galar.gif",
-            "standard": "yamask.gif",
-            "unova": "yamask.gif"
+            "standard": "yamask.gif"
         },
         "563": {
             "standard": "cofagrigus.gif"
@@ -1975,7 +1985,7 @@
             "standard": "trubbish.gif"
         },
         "569": {
-            "gmax": "garbodor-gmax.gif",
+            "gigantamax": "garbodor-gmax.gif",
             "standard": "garbodor.gif"
         },
         "570": {
@@ -2024,9 +2034,15 @@
             "standard": "vanilluxe.gif"
         },
         "585": {
+            "autumn": "deerling-autumn.gif",
+            "summer": "deerling-summer.gif",
+            "winter": "deerling-winter.gif",
             "standard": "deerling.gif"
         },
         "586": {
+            "autumn": "sawsbuck-autumn.gif",
+            "summer": "sawsbuck-summer.gif",
+            "winter": "sawsbuck-winter.gif",
             "standard": "sawsbuck.gif"
         },
         "587": {
@@ -2046,13 +2062,11 @@
         },
         "592": {
             "female": "frillish-f.gif",
-            "male": "frillish.gif",
-            "standard": "frillish.gif"
+            "male": "frillish.gif"
         },
         "593": {
             "female": "jellicent-f.gif",
-            "male": "jellicent.gif",
-            "standard": "jellicent.gif"
+            "male": "jellicent.gif"
         },
         "594": {
             "standard": "alomomola.gif"
@@ -2070,10 +2084,10 @@
             "standard": "ferrothorn.gif"
         },
         "599": {
-            "standard": "klink.gif"
+            "standard": "klinklang.gif"
         },
         "600": {
-            "standard": "klang.gif"
+            "standard": "klinklang.gif"
         },
         "601": {
             "standard": "klinklang.gif"
@@ -2128,8 +2142,7 @@
         },
         "618": {
             "galar": "stunfisk-galar.gif",
-            "standard": "stunfisk.gif",
-            "unova": "stunfisk.gif"
+            "standard": "stunfisk.gif"
         },
         "619": {
             "standard": "mienfoo.gif"
@@ -2198,9 +2211,11 @@
             "standard": "virizion.gif"
         },
         "641": {
+            "therian": "tornadus-therian.gif",
             "standard": "tornadus.gif"
         },
         "642": {
+            "therian": "thundurus-therian.gif",
             "standard": "thundurus.gif"
         },
         "643": {
@@ -2210,18 +2225,27 @@
             "standard": "zekrom.gif"
         },
         "645": {
+            "therian": "landorus-therian.gif",
             "standard": "landorus.gif"
         },
         "646": {
+            "black": "kyurem-black.gif",
+            "white": "kyurem-white.gif",
             "standard": "kyurem.gif"
         },
         "647": {
+            "resolute": "keldeo-resolute.gif",
             "standard": "keldeo.gif"
         },
         "648": {
+            "pirouette": "meloetta-pirouette.gif",
             "standard": "meloetta.gif"
         },
         "649": {
+            "burn": "genesect-burn.gif",
+            "chill": "genesect-chill.gif",
+            "douse": "genesect-douse.gif",
+            "shock": "genesect-shock.gif",
             "standard": "genesect.gif"
         },
         "650": {
@@ -2249,6 +2273,7 @@
             "standard": "frogadier.gif"
         },
         "658": {
+            "ash": "greninja-ash.gif",
             "standard": "greninja.gif"
         },
         "659": {
@@ -2273,6 +2298,25 @@
             "standard": "spewpa.gif"
         },
         "666": {
+            "archipelago": "vivillon-archipelago.gif",
+            "continental": "vivillon-continental.gif",
+            "elegant": "vivillon-elegant.gif",
+            "femaleancy": "vivillon-fancy.gif",
+            "garden": "vivillon-garden.gif",
+            "highplains": "vivillon-highplains.gif",
+            "icysnow": "vivillon-icysnow.gif",
+            "jungle": "vivillon-jungle.gif",
+            "marine": "vivillon-marine.gif",
+            "modern": "vivillon-modern.gif",
+            "monsoon": "vivillon-monsoon.gif",
+            "ocean": "vivillon-ocean.gif",
+            "pokeball": "vivillon-pokeball.gif",
+            "polar": "vivillon-polar.gif",
+            "river": "vivillon-river.gif",
+            "sandstorm": "vivillon-sandstorm.gif",
+            "savanna": "vivillon-savanna.gif",
+            "sun": "vivillon-sun.gif",
+            "tundra": "vivillon-tundra.gif",
             "standard": "vivillon.gif"
         },
         "667": {
@@ -2280,16 +2324,28 @@
         },
         "668": {
             "female": "pyroar-f.gif",
-            "male": "pyroar.gif",
-            "standard": "pyroar.gif"
+            "male": "pyroar.gif"
         },
         "669": {
+            "blue": "flabebe-blue.gif",
+            "orange": "flabebe-orange.gif",
+            "white": "flabebe-white.gif",
+            "yellow": "flabebe-yellow.gif",
             "standard": "flabebe.gif"
         },
         "670": {
+            "blue": "floette-blue.gif",
+            "eternal": "floette-eternal.gif",
+            "orange": "floette-orange.gif",
+            "white": "floette-white.gif",
+            "yellow": "floette-yellow.gif",
             "standard": "floette.gif"
         },
         "671": {
+            "blue": "florges-blue.gif",
+            "orange": "florges-orange.gif",
+            "white": "florges-white.gif",
+            "yellow": "florges-yellow.gif",
             "standard": "florges.gif"
         },
         "672": {
@@ -2305,6 +2361,15 @@
             "standard": "pangoro.gif"
         },
         "676": {
+            "dandy": "furfrou-dandy.gif",
+            "debutante": "furfrou-debutante.gif",
+            "diamond": "furfrou-diamond.gif",
+            "heart": "furfrou-heart.gif",
+            "kabuki": "furfrou-kabuki.gif",
+            "lareine": "furfrou-lareine.gif",
+            "matron": "furfrou-matron.gif",
+            "pharaoh": "furfrou-pharaoh.gif",
+            "star": "furfrou-star.gif",
             "standard": "furfrou.gif"
         },
         "677": {
@@ -2312,8 +2377,7 @@
         },
         "678": {
             "female": "meowstic-f.gif",
-            "male": "meowstic.gif",
-            "standard": "meowstic.gif"
+            "male": "meowstic.gif"
         },
         "679": {
             "standard": "honedge.gif"
@@ -2322,6 +2386,7 @@
             "standard": "doublade.gif"
         },
         "681": {
+            "blade": "aegislash-blade.gif",
             "standard": "aegislash.gif"
         },
         "682": {
@@ -2409,9 +2474,15 @@
             "standard": "trevenant.gif"
         },
         "710": {
+            "large": "pumpkaboo-large.gif",
+            "small": "pumpkaboo-small.gif",
+            "super": "pumpkaboo-super.gif",
             "standard": "pumpkaboo.gif"
         },
         "711": {
+            "large": "gourgeist-large.gif",
+            "small": "gourgeist-small.gif",
+            "super": "gourgeist-super.gif",
             "standard": "gourgeist.gif"
         },
         "712": {
@@ -2427,7 +2498,7 @@
             "standard": "noivern.gif"
         },
         "716": {
-            "neutral": "xerneas.gif",
+            "neutral": "xerneas-neutral.gif",
             "standard": "xerneas.gif"
         },
         "717": {
@@ -2435,7 +2506,6 @@
         },
         "718": {
             "10": "zygarde-10.gif",
-            "50": "zygarde.gif",
             "complete": "zygarde-complete.gif",
             "standard": "zygarde.gif"
         },
@@ -2444,6 +2514,7 @@
             "standard": "diancie.gif"
         },
         "720": {
+            "mega": "hoopa-mega.gif",
             "unbound": "hoopa-unbound.gif",
             "standard": "hoopa.gif"
         },
@@ -2477,6 +2548,22 @@
         "730": {
             "standard": "primarina.gif"
         },
+        "731": {
+            "standard": "pikipek.gif"
+        },
+        "732": {
+            "standard": "trumbeak.gif"
+        },
+        "733": {
+            "standard": "toucannon.gif"
+        },
+        "734": {
+            "standard": "yungoos.gif"
+        },
+        "735": {
+            "totem": "gumshoos-totem.gif",
+            "standard": "gumshoos.gif"
+        },
         "736": {
             "standard": "grubbin.gif"
         },
@@ -2484,7 +2571,20 @@
             "standard": "charjabug.gif"
         },
         "738": {
+            "totem": "vikavolt-totem.gif",
             "standard": "vikavolt.gif"
+        },
+        "739": {
+            "standard": "crabrawler.gif"
+        },
+        "740": {
+            "standard": "crabominable.gif"
+        },
+        "741": {
+            "pau": "oricorio-pau.gif",
+            "pompom": "oricorio-pompom.gif",
+            "sensu": "oricorio-sensu.gif",
+            "standard": "oricorio.gif"
         },
         "742": {
             "standard": "cutiefly.gif"
@@ -2496,6 +2596,8 @@
             "standard": "rockruff.gif"
         },
         "745": {
+            "dusk": "lycanroc-dusk.gif",
+            "midnight": "lycanroc-midnight.gif",
             "standard": "lycanroc.gif"
         },
         "746": {
@@ -2518,12 +2620,14 @@
             "standard": "dewpider.gif"
         },
         "752": {
+            "totem": "araquanid-totem.gif",
             "standard": "araquanid.gif"
         },
         "753": {
             "standard": "fomantis.gif"
         },
         "754": {
+            "totem": "lurantis-totem.gif",
             "standard": "lurantis.gif"
         },
         "755": {
@@ -2536,6 +2640,7 @@
             "standard": "salandit.gif"
         },
         "758": {
+            "totem": "salazzle-totem.gif",
             "standard": "salazzle.gif"
         },
         "759": {
@@ -2585,30 +2690,49 @@
             "dark": "silvally-dark.gif",
             "dragon": "silvally-dragon.gif",
             "electric": "silvally-electric.gif",
-            "fairy": "silvally-fairy.gif",
-            "fighting": "silvally-fighting.gif",
-            "fire": "silvally-fire.gif",
-            "flying": "silvally-flying.gif",
+            "femaleairy": "silvally-fairy.gif",
+            "femaleighting": "silvally-fighting.gif",
+            "femaleire": "silvally-fire.gif",
+            "femalelying": "silvally-flying.gif",
             "ghost": "silvally-ghost.gif",
             "grass": "silvally-grass.gif",
             "ground": "silvally-ground.gif",
             "ice": "silvally-ice.gif",
-            "normal": "silvally.gif",
             "poison": "silvally-poison.gif",
             "psychic": "silvally-psychic.gif",
             "rock": "silvally-rock.gif",
-            "standard": "silvally.gif",
             "steel": "silvally-steel.gif",
-            "water": "silvally-water.gif"
+            "water": "silvally-water.gif",
+            "standard": "silvally.gif"
+        },
+        "774": {
+            "blue": "minior-blue.gif",
+            "green": "minior-green.gif",
+            "indigo": "minior-indigo.gif",
+            "meteor": "minior-meteor.gif",
+            "orange": "minior-orange.gif",
+            "violet": "minior-violet.gif",
+            "yellow": "minior-yellow.gif",
+            "standard": "minior.gif"
+        },
+        "775": {
+            "standard": "komala.gif"
         },
         "776": {
             "standard": "turtonator.gif"
         },
         "777": {
+            "totem": "togedemaru-totem.gif",
             "standard": "togedemaru.gif"
         },
         "778": {
+            "busted totem": "mimikyu-busted-totem.gif",
+            "busted": "mimikyu-busted.gif",
+            "totem": "mimikyu-totem.gif",
             "standard": "mimikyu.gif"
+        },
+        "779": {
+            "standard": "bruxish.gif"
         },
         "780": {
             "standard": "drampa.gif"
@@ -2623,7 +2747,8 @@
             "standard": "hakamoo.gif"
         },
         "784": {
-            "standard": "kommoo.gif"
+            "standard": "kommoo.gif",
+            "totem": "kommo-o-totem.gif"
         },
         "785": {
             "standard": "tapukoko.gif"
@@ -2671,9 +2796,13 @@
             "standard": "guzzlord.gif"
         },
         "800": {
+            "dawnwings": "necrozma-dawnwings.gif",
+            "duskmane": "necrozma-duskmane.gif",
+            "ultra": "necrozma-ultra.gif",
             "standard": "necrozma.gif"
         },
         "801": {
+            "original": "magearna-original.gif",
             "standard": "magearna.gif"
         },
         "802": {
@@ -2698,7 +2827,7 @@
             "standard": "meltan.gif"
         },
         "809": {
-            "gmax": "melmetal-gmax.gif",
+            "gigantamax": "melmetal-gmax.gif",
             "standard": "melmetal.gif"
         },
         "810": {
@@ -2708,7 +2837,6 @@
             "standard": "thwackey.gif"
         },
         "812": {
-            "gmax": "rillaboom-gmax.gif",
             "standard": "rillaboom.gif"
         },
         "813": {
@@ -2718,7 +2846,6 @@
             "standard": "raboot.gif"
         },
         "815": {
-            "gmax": "cinderace-gmax.gif",
             "standard": "cinderace.gif"
         },
         "816": {
@@ -2728,7 +2855,7 @@
             "standard": "drizzile.gif"
         },
         "818": {
-            "gmax": "inteleon-gmax.gif",
+            "gigantamax": "inteleon-gmax.gif",
             "standard": "inteleon.gif"
         },
         "819": {
@@ -2744,7 +2871,7 @@
             "standard": "corvisquire.gif"
         },
         "823": {
-            "gmax": "corviknight-gmax.gif",
+            "gigantamax": "corviknight-gmax.gif",
             "standard": "corviknight.gif"
         },
         "824": {
@@ -2754,7 +2881,7 @@
             "standard": "dottler.gif"
         },
         "826": {
-            "gmax": "orbeetle-gmax.gif",
+            "gigantamax": "orbeetle-gmax.gif",
             "standard": "orbeetle.gif"
         },
         "827": {
@@ -2779,7 +2906,7 @@
             "standard": "chewtle.gif"
         },
         "834": {
-            "gmax": "drednaw-gmax.gif",
+            "gigantamax": "drednaw-gmax.gif",
             "standard": "drednaw.gif"
         },
         "835": {
@@ -2795,28 +2922,30 @@
             "standard": "carkol.gif"
         },
         "839": {
-            "gmax": "coalossal-gmax.gif",
+            "gigantamax": "coalossal-gmax.gif",
             "standard": "coalossal.gif"
         },
         "840": {
             "standard": "applin.gif"
         },
         "841": {
-            "gmax": "flapple-gmax.gif",
+            "gigantamax": "flapple-gmax.gif",
             "standard": "flapple.gif"
         },
         "842": {
-            "gmax": "appletun-gmax.gif",
+            "gigantamax": "appletun-gmax.gif",
             "standard": "appletun.gif"
         },
         "843": {
             "standard": "silicobra.gif"
         },
         "844": {
-            "gmax": "sandaconda-gmax.gif",
+            "gigantamax": "sandaconda-gmax.gif",
             "standard": "sandaconda.gif"
         },
         "845": {
+            "gorging": "cramorant-gorging.gif",
+            "gulping": "cramorant-gulping.gif",
             "standard": "cramorant.gif"
         },
         "846": {
@@ -2829,16 +2958,15 @@
             "standard": "toxel.gif"
         },
         "849": {
-            "amped": "toxtricity.gif",
-            "gmax": "toxtricity.gif",
-            "lowkey": "toxtricity.gif",
+            "gigantamax": "toxtricity-gmax.gif",
+            "lowkey": "toxtricity-lowkey.gif",
             "standard": "toxtricity.gif"
         },
         "850": {
             "standard": "sizzlipede.gif"
         },
         "851": {
-            "gmax": "centiskorch-gmax.gif",
+            "gigantamax": "centiskorch-gmax.gif",
             "standard": "centiskorch.gif"
         },
         "852": {
@@ -2848,13 +2976,11 @@
             "standard": "grapploct.gif"
         },
         "854": {
-            "authentic": "sinistea-antique.gif",
-            "phony": "sinistea.gif",
+            "antique": "sinistea-antique.gif",
             "standard": "sinistea.gif"
         },
         "855": {
-            "authentic": "polteageist-antique.gif",
-            "phony": "polteageist.gif",
+            "antique": "polteageist-antique.gif",
             "standard": "polteageist.gif"
         },
         "856": {
@@ -2864,7 +2990,7 @@
             "standard": "hattrem.gif"
         },
         "858": {
-            "gmax": "hatterene-gmax.gif",
+            "gigantamax": "hatterene-gmax.gif",
             "standard": "hatterene.gif"
         },
         "859": {
@@ -2874,7 +3000,7 @@
             "standard": "morgrem.gif"
         },
         "861": {
-            "gmax": "grimmsnarl-gmax.gif",
+            "gigantamax": "grimmsnarl-gmax.gif",
             "standard": "grimmsnarl.gif"
         },
         "862": {
@@ -2899,71 +3025,70 @@
             "standard": "milcery.gif"
         },
         "869": {
-            "caramel-swirl-berry": "alcremie-caramel-swirl-berry.gif",
-            "caramel-swirl-clover": "alcremie-caramel-swirl-clover.gif",
-            "caramel-swirl-flower": "alcremie-caramel-swirl-flower.gif",
-            "caramel-swirl-love": "alcremie-caramel-swirl-love.gif",
-            "caramel-swirl-ribbon": "alcremie-caramel-swirl-ribbon.gif",
-            "caramel-swirl-star": "alcremie-caramel-swirl-star.gif",
-            "caramel-swirl-strawberry": "alcremie-caramelswirl.gif",
-            "gmax": "alcremie-gmax.gif",
-            "lemon-cream-berry": "alcremie-lemon-cream-berry.gif",
-            "lemon-cream-clover": "alcremie-lemon-cream-clover.gif",
-            "lemon-cream-flower": "alcremie-lemon-cream-flower.gif",
-            "lemon-cream-love": "alcremie-lemon-cream-love.gif",
-            "lemon-cream-ribbon": "alcremie-lemon-cream-ribbon.gif",
-            "lemon-cream-star": "alcremie-lemon-cream-star.gif",
-            "lemon-cream-strawberry": "alcremie-lemoncream.gif",
-            "matcha-cream-berry": "alcremie-matcha-cream-berry.gif",
-            "matcha-cream-clover": "alcremie-matcha-cream-clover.gif",
-            "matcha-cream-flower": "alcremie-matcha-cream-flower.gif",
-            "matcha-cream-love": "alcremie-matcha-cream-love.gif",
-            "matcha-cream-ribbon": "alcremie-matcha-cream-ribbon.gif",
-            "matcha-cream-star": "alcremie-matcha-cream-star.gif",
-            "matcha-cream-strawberry": "alcremie-matchacream.gif",
-            "mint-cream-berry": "alcremie-mint-cream-berry.gif",
-            "mint-cream-clover": "alcremie-mint-cream-clover.gif",
-            "mint-cream-flower": "alcremie-mint-cream-flower.gif",
-            "mint-cream-love": "alcremie-mint-cream-love.gif",
-            "mint-cream-ribbon": "alcremie-mint-cream-ribbon.gif",
-            "mint-cream-star": "alcremie-mint-cream-star.gif",
-            "mint-cream-strawberry": "alcremie-mintcream.gif",
-            "rainbow-swirl-berry": "alcremie-rainbow-swirl-berry.gif",
-            "rainbow-swirl-clover": "alcremie-rainbow-swirl-clover.gif",
-            "rainbow-swirl-flower": "alcremie-rainbow-swirl-flower.gif",
-            "rainbow-swirl-love": "alcremie-rainbow-swirl-love.gif",
-            "rainbow-swirl-ribbon": "alcremie-rainbow-swirl-ribbon.gif",
-            "rainbow-swirl-star": "alcremie-rainbow-swirl-star.gif",
-            "rainbow-swirl-strawberry": "alcremie-rainbowswirl.gif",
-            "ruby-cream-berry": "alcremie-ruby-cream-berry.gif",
-            "ruby-cream-clover": "alcremie-ruby-cream-clover.gif",
-            "ruby-cream-flower": "alcremie-ruby-cream-flower.gif",
-            "ruby-cream-love": "alcremie-ruby-cream-love.gif",
-            "ruby-cream-ribbon": "alcremie-ruby-cream-ribbon.gif",
-            "ruby-cream-star": "alcremie-ruby-cream-star.gif",
-            "ruby-cream-strawberry": "alcremie-rubycream.gif",
-            "ruby-swirl-berry": "alcremie-ruby-swirl-berry.gif",
-            "ruby-swirl-clover": "alcremie-ruby-swirl-clover.gif",
-            "ruby-swirl-flower": "alcremie-ruby-swirl-flower.gif",
-            "ruby-swirl-love": "alcremie-ruby-swirl-love.gif",
-            "ruby-swirl-ribbon": "alcremie-ruby-swirl-ribbon.gif",
-            "ruby-swirl-star": "alcremie-ruby-swirl-star.gif",
-            "ruby-swirl-strawberry": "alcremie-rubyswirl.gif",
-            "salted-cream-berry": "alcremie-salted-cream-berry.gif",
-            "salted-cream-clover": "alcremie-salted-cream-clover.gif",
-            "salted-cream-flower": "alcremie-salted-cream-flower.gif",
-            "salted-cream-love": "alcremie-salted-cream-love.gif",
-            "salted-cream-ribbon": "alcremie-salted-cream-ribbon.gif",
-            "salted-cream-star": "alcremie-salted-cream-star.gif",
-            "salted-cream-strawberry": "alcremie-saltedcream.gif",
-            "standard": "alcremie.gif",
-            "vanilla-cream-berry": "alcremie-vanilla-cream-berry.gif",
-            "vanilla-cream-clover": "alcremie-vanilla-cream-clover.gif",
-            "vanilla-cream-flower": "alcremie-vanilla-cream-flower.gif",
-            "vanilla-cream-love": "alcremie-vanilla-cream-love.gif",
-            "vanilla-cream-ribbon": "alcremie-vanilla-cream-ribbon.gif",
-            "vanilla-cream-star": "alcremie-vanilla-cream-star.gif",
-            "vanilla-cream-strawberry": "alcremie.gif"
+            "caramel swirl berry": "alcremie-caramelswirl-berry.gif",
+            "caramel swirl clover": "alcremie-caramelswirl-clover.gif",
+            "caramel swirl femalelower": "alcremie-caramelswirl-flower.gif",
+            "caramel swirl love": "alcremie-caramelswirl-love.gif",
+            "caramel swirl ribbon": "alcremie-caramelswirl-ribbon.gif",
+            "caramel swirl star": "alcremie-caramelswirl-star.gif",
+            "caramel swirl": "alcremie-caramelswirl.gif",
+            "gigantamax": "alcremie-gmax.gif",
+            "lemon cream berry": "alcremie-lemoncream-berry.gif",
+            "lemon cream clover": "alcremie-lemoncream-clover.gif",
+            "lemon cream femalelower": "alcremie-lemoncream-flower.gif",
+            "lemon cream love": "alcremie-lemoncream-love.gif",
+            "lemon cream ribbon": "alcremie-lemoncream-ribbon.gif",
+            "lemon cream star": "alcremie-lemoncream-star.gif",
+            "lemon cream": "alcremie-lemoncream.gif",
+            "matcha cream berry": "alcremie-matchacream-berry.gif",
+            "matcha cream clover": "alcremie-matchacream-clover.gif",
+            "matcha cream femalelower": "alcremie-matchacream-flower.gif",
+            "matcha cream love": "alcremie-matchacream-love.gif",
+            "matcha cream ribbon": "alcremie-matchacream-ribbon.gif",
+            "matcha cream star": "alcremie-matchacream-star.gif",
+            "matcha cream": "alcremie-matchacream.gif",
+            "mint cream berry": "alcremie-mintcream-berry.gif",
+            "mint cream clover": "alcremie-mintcream-clover.gif",
+            "mint cream femalelower": "alcremie-mintcream-flower.gif",
+            "mint cream love": "alcremie-mintcream-love.gif",
+            "mint cream ribbon": "alcremie-mintcream-ribbon.gif",
+            "mint cream star": "alcremie-mintcream-star.gif",
+            "mint cream": "alcremie-mintcream.gif",
+            "rainbow swirl berry": "alcremie-rainbowswirl-berry.gif",
+            "rainbow swirl clover": "alcremie-rainbowswirl-clover.gif",
+            "rainbow swirl femalelower": "alcremie-rainbowswirl-flower.gif",
+            "rainbow swirl love": "alcremie-rainbowswirl-love.gif",
+            "rainbow swirl ribbon": "alcremie-rainbowswirl-ribbon.gif",
+            "rainbow swirl star": "alcremie-rainbowswirl-star.gif",
+            "rainbow swirl": "alcremie-rainbowswirl.gif",
+            "ruby cream berry": "alcremie-rubycream-berry.gif",
+            "ruby cream clover": "alcremie-rubycream-clover.gif",
+            "ruby cream femalelower": "alcremie-rubycream-flower.gif",
+            "ruby cream love": "alcremie-rubycream-love.gif",
+            "ruby cream ribbon": "alcremie-rubycream-ribbon.gif",
+            "ruby cream star": "alcremie-rubycream-star.gif",
+            "ruby cream": "alcremie-rubycream.gif",
+            "ruby swirl berry": "alcremie-rubyswirl-berry.gif",
+            "ruby swirl clover": "alcremie-rubyswirl-clover.gif",
+            "ruby swirl femalelower": "alcremie-rubyswirl-flower.gif",
+            "ruby swirl love": "alcremie-rubyswirl-love.gif",
+            "ruby swirl ribbon": "alcremie-rubyswirl-ribbon.gif",
+            "ruby swirl star": "alcremie-rubyswirl-star.gif",
+            "ruby swirl": "alcremie-rubyswirl.gif",
+            "salted cream berry": "alcremie-saltedcream-berry.gif",
+            "salted cream clover": "alcremie-saltedcream-clover.gif",
+            "salted cream femalelower": "alcremie-saltedcream-flower.gif",
+            "salted cream love": "alcremie-saltedcream-love.gif",
+            "salted cream ribbon": "alcremie-saltedcream-ribbon.gif",
+            "salted cream star": "alcremie-saltedcream-star.gif",
+            "salted cream": "alcremie-saltedcream.gif",
+            "vanilla cream berry": "alcremie-vanillacream-berry.gif",
+            "vanilla cream clover": "alcremie-vanillacream-clover.gif",
+            "vanilla cream femalelower": "alcremie-vanillacream-flower.gif",
+            "vanilla cream love": "alcremie-vanillacream-love.gif",
+            "vanilla cream ribbon": "alcremie-vanillacream-ribbon.gif",
+            "vanilla cream star": "alcremie-vanillacream-star.gif",
+            "standard": "alcremie.gif"
         },
         "870": {
             "standard": "falinks.gif"
@@ -2981,23 +3106,22 @@
             "standard": "stonjourner.gif"
         },
         "875": {
-            "ice": "eiscue.gif",
             "noice": "eiscue-noice.gif",
             "standard": "eiscue.gif"
         },
         "876": {
             "female": "indeedee-f.gif",
-            "male": "indeedee.gif",
-            "standard": "indeedee.gif"
+            "male": "indeedee.gif"
         },
         "877": {
+            "hangry": "morpeko-hangry.gif",
             "standard": "morpeko.gif"
         },
         "878": {
             "standard": "cufant.gif"
         },
         "879": {
-            "gmax": "copperajah-gmax.gif",
+            "gigantamax": "copperajah-gmax.gif",
             "standard": "copperajah.gif"
         },
         "880": {
@@ -3013,7 +3137,7 @@
             "standard": "arctovish.gif"
         },
         "884": {
-            "gmax": "duraludon-gmax.gif",
+            "gigantamax": "duraludon-gmax.gif",
             "standard": "duraludon.gif"
         },
         "885": {
@@ -3027,12 +3151,10 @@
         },
         "888": {
             "crowned": "zacian-crowned.gif",
-            "heroofmanybattles": "zacian.gif",
             "standard": "zacian.gif"
         },
         "889": {
             "crowned": "zamazenta-crowned.gif",
-            "heroofmanybattles": "zamazenta.gif",
             "standard": "zamazenta.gif"
         },
         "890": {
@@ -3043,12 +3165,8 @@
             "standard": "kubfu.gif"
         },
         "892": {
-            "gmax": "urshifu-rapid-strike.gif",
-            "gmaxrapidstrike": "urshifu-rapid-strike.gif",
-            "gmaxsinglestrike": "urshifu-single-strike.gif",
             "rapidstrike": "urshifu-rapidstrike.gif",
-            "singlestrike": "urshifu.gif",
-            "standard": "urshifu.gif"
+            "singlestrike": "urshifu.gif"
         },
         "893": {
             "dada": "zarude-dada.gif",
@@ -3070,6 +3188,397 @@
             "ice": "calyrex-ice.gif",
             "shadow": "calyrex-shadow.gif",
             "standard": "calyrex.gif"
+        },
+        "899": {
+            "standard": "wyrdeer.gif"
+        },
+        "900": {
+            "standard": "kleavor.gif"
+        },
+        "901": {
+            "standard": "ursaluna.gif",
+            "bloodmoon": "ursaluna-bloodmoon.gif"
+        },
+        "902": {
+            "standard": "basculegion.gif"
+        },
+        "903": {
+            "standard": "sneasler.gif"
+        },
+        "904": {
+            "standard": "overqwil.gif"
+        },
+        "905": {
+            "therian": "enamorus-therian.gif",
+            "incarnate": "enamorus.gif"
+        },
+        "906": {
+            "standard": "906.gif"
+        },
+        "907": {
+            "standard": "907.gif"
+        },
+        "908": {
+            "standard": "908.gif"
+        },
+        "909": {
+            "standard": "909.gif"
+        },
+        "910": {
+            "standard": "910.gif"
+        },
+        "911": {
+            "standard": "911.gif"
+        },
+        "912": {
+            "standard": "912.gif"
+        },
+        "913": {
+            "standard": "913.gif"
+        },
+        "914": {
+            "standard": "914.gif"
+        },
+        "915": {
+            "standard": "915.gif"
+        },
+        "916": {
+            "male": "916.gif",
+            "female": "916-f.gif"
+        },
+        "917": {
+            "standard": "917.gif"
+        },
+        "918": {
+            "standard": "918.gif"
+        },
+        "919": {
+            "standard": "919.gif"
+        },
+        "920": {
+            "standard": "920.gif"
+        },
+        "921": {
+            "standard": "921.gif"
+        },
+        "922": {
+            "standard": "922.gif"
+        },
+        "923": {
+            "standard": "923.gif"
+        },
+        "924": {
+            "standard": "924.gif"
+        },
+        "925": {
+            "family of four": "925.gif",
+            "family of three": "925-1.gif"
+        },
+        "926": {
+            "standard": "926.gif"
+        },
+        "927": {
+            "standard": "927.gif"
+        },
+        "928": {
+            "standard": "928.gif"
+        },
+        "929": {
+            "standard": "929.gif"
+        },
+        "930": {
+            "standard": "930.gif"
+        },
+        "931": {
+            "green": "931.gif",
+            "blue": "931-1.gif",
+            "yellow": "931-2.gif",
+            "white": "931-3.gif"
+        },
+        "932": {
+            "standard": "932.gif"
+        },
+        "933": {
+            "standard": "933.gif"
+        },
+        "934": {
+            "standard": "934.gif"
+        },
+        "935": {
+            "standard": "935.gif"
+        },
+        "936": {
+            "standard": "936.gif"
+        },
+        "937": {
+            "standard": "937.gif"
+        },
+        "938": {
+            "standard": "938.gif"
+        },
+        "939": {
+            "standard": "939.gif"
+        },
+        "940": {
+            "standard": "940.gif"
+        },
+        "941": {
+            "standard": "941.gif"
+        },
+        "942": {
+            "standard": "942.gif"
+        },
+        "943": {
+            "standard": "943.gif"
+        },
+        "944": {
+            "standard": "944.gif"
+        },
+        "945": {
+            "standard": "945.gif"
+        },
+        "946": {
+            "standard": "946.gif"
+        },
+        "947": {
+            "standard": "947.gif"
+        },
+        "948": {
+            "standard": "948.gif"
+        },
+        "949": {
+            "standard": "949.gif"
+        },
+        "950": {
+            "standard": "950.gif"
+        },
+        "951": {
+            "standard": "951.gif"
+        },
+        "952": {
+            "standard": "952.gif"
+        },
+        "953": {
+            "standard": "953.gif"
+        },
+        "954": {
+            "standard": "954.gif"
+        },
+        "955": {
+            "standard": "955.gif"
+        },
+        "956": {
+            "standard": "956.gif"
+        },
+        "957": {
+            "standard": "957.gif"
+        },
+        "958": {
+            "standard": "958.gif"
+        },
+        "959": {
+            "standard": "959.gif"
+        },
+        "960": {
+            "standard": "960.gif"
+        },
+        "961": {
+            "standard": "961.gif"
+        },
+        "962": {
+            "standard": "962.gif"
+        },
+        "963": {
+            "standard": "963.gif"
+        },
+        "964": {
+            "zero": "964.gif",
+            "hero": "964-1.gif"
+        },
+        "965": {
+            "standard": "965.gif"
+        },
+        "966": {
+            "standard": "966.gif"
+        },
+        "967": {
+            "standard": "967.gif"
+        },
+        "968": {
+            "standard": "968.gif"
+        },
+        "969": {
+            "standard": "969.gif"
+        },
+        "970": {
+            "standard": "970.gif"
+        },
+        "971": {
+            "standard": "971.gif"
+        },
+        "972": {
+            "standard": "972.gif"
+        },
+        "973": {
+            "standard": "973.gif"
+        },
+        "974": {
+            "standard": "974.gif"
+        },
+        "975": {
+            "standard": "975.gif"
+        },
+        "976": {
+            "standard": "976.gif"
+        },
+        "977": {
+            "standard": "977.gif"
+        },
+        "978": {
+            "curly": "978.gif",
+            "droopy": "978-1.gif",
+            "stretchy": "978-2.gif"
+        },
+        "979": {
+            "standard": "979.gif"
+        },
+        "980": {
+            "standard": "980.gif"
+        },
+        "981": {
+            "standard": "981.gif"
+        },
+        "982": {
+            "three segment": "982.gif",
+            "four segment": "982-1.gif"
+        },
+        "983": {
+            "standard": "983.gif"
+        },
+        "984": {
+            "standard": "984.gif"
+        },
+        "985": {
+            "standard": "985.gif"
+        },
+        "986": {
+            "standard": "986.gif"
+        },
+        "987": {
+            "standard": "987.gif"
+        },
+        "988": {
+            "standard": "988.gif"
+        },
+        "989": {
+            "standard": "989.gif"
+        },
+        "990": {
+            "standard": "990.gif"
+        },
+        "991": {
+            "standard": "991.gif"
+        },
+        "992": {
+            "standard": "992.gif"
+        },
+        "993": {
+            "standard": "993.gif"
+        },
+        "994": {
+            "standard": "994.gif"
+        },
+        "995": {
+            "standard": "995.gif"
+        },
+        "996": {
+            "standard": "996.gif"
+        },
+        "997": {
+            "standard": "997.gif"
+        },
+        "998": {
+            "standard": "998.gif"
+        },
+        "999": {
+            "chest": "999.gif",
+            "roaming": "999-1.gif"
+        },
+        "1000": {
+            "standard": "1000.gif"
+        },
+        "1001": {
+            "standard": "1001.gif"
+        },
+        "1002": {
+            "standard": "1002.gif"
+        },
+        "1003": {
+            "standard": "1003.gif"
+        },
+        "1004": {
+            "standard": "1004.gif"
+        },
+        "1005": {
+            "standard": "1005.gif"
+        },
+        "1006": {
+            "standard": "1006.gif"
+        },
+        "1007": {
+            "standard": "1007.gif"
+        },
+        "1008": {
+            "standard": "1008.gif"
+        },
+        "1009": {
+            "standard": "1009.gif"
+        },
+        "1010": {
+            "standard": "1010.gif"
+        }
+        ,
+        "1011": {
+            "standard": "1011.gif"
+        },
+        "1012": {
+            "standard": "1012.gif"
+        },
+        "1013": {
+            "standard": "1013.gif"
+        },
+        "1014": {
+            "standard": "1014.gif"
+        },
+        "1015": {
+            "standard": "1015.gif"
+        },
+        "1016": {
+            "standard": "1016.gif"
+        },
+        "1017": {
+            "standard": "1017.gif"
+        },
+        "1018": {
+            "standard": "1018.gif"
+        },
+        "1019": {
+            "standard": "1019.gif"
+        },
+        "1020": {
+            "standard": "1020.gif"
+        },
+        "1021": {
+            "standard": "1021.gif"
+        },
+        "1022": {
+            "standard": "1022.gif"
+        },
+        "1023": {
+            "standard": "1023.gif"
+        },
+        "1024": {
+            "standard": "1024.gif"
         }
     }
 }
